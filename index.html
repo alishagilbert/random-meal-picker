@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Random Meal Picker</title>
+<style>
+body{font-family:Arial;background:#fefce8;padding:25px;text-align:center}
+main{max-width:450px;margin:auto;background:white;padding:30px;border-radius:14px}
+select,button{width:100%;padding:13px;margin:10px 0;box-sizing:border-box}
+button{background:#ca8a04;color:white;border:0;border-radius:7px;cursor:pointer}
+#result{background:#fef9c3;padding:25px;margin-top:20px;border-radius:10px}
+#meal{font-size:25px;font-weight:bold}
+</style>
+</head>
+<body>
+<main>
+<h1>Random Meal Picker</h1>
+<p>Not sure what to eat today?</p>
+<select id="category">
+<option value="all">All Meals</option>
+<option value="breakfast">Breakfast</option>
+<option value="lunch">Lunch</option>
+<option value="dinner">Dinner</option>
+</select>
+<button id="pick">Pick a Random Meal</button>
+<div id="result">
+<div id="meal">Your meal will appear here.</div>
+<p id="type"></p>
+</div>
+</main>
+<script>
+const meals=[
+{name:"Pancakes",type:"breakfast"},
+{name:"Omelette",type:"breakfast"},
+{name:"Fruit Salad",type:"breakfast"},
+{name:"Vegetable Sandwich",type:"breakfast"},
+{name:"Chicken Rice",type:"lunch"},
+{name:"Grilled Fish",type:"lunch"},
+{name:"Vegetable Pasta",type:"lunch"},
+{name:"Chicken Soup",type:"dinner"},
+{name:"Grilled Chicken",type:"dinner"},
+{name:"Vegetable Curry",type:"dinner"},
+{name:"Rice and Lentils",type:"dinner"},
+{name:"Baked Potatoes",type:"dinner"}
+];
+const category=document.getElementById("category");
+const meal=document.getElementById("meal");
+const type=document.getElementById("type");
+let previous="";
+
+document.getElementById("pick").onclick=()=>{
+const selected=meals.filter(item=>
+category.value==="all"||item.type===category.value
+);
+let available=selected.filter(item=>item.name!==previous);
+if(!available.length)available=selected;
+const choice=available[Math.floor(Math.random()*available.length)];
+previous=choice.name;
+meal.textContent=choice.name;
+type.textContent="Category: "+choice.type.toUpperCase();
+};
+</script>
+</main>
+</body>
+</html>
