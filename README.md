@@ -1,1 +1,12 @@
-# random-meal-picker
+# Random Meal Picker
+
+A simple tool for selecting random meals.
+
+## Features
+- Add meal options
+- Pick a random meal
+- View selected meals
+- Organize meal choices
+
+## Purpose
+To make everyday meal decisions easier.
