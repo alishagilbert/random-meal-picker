@@ -10,3 +10,5 @@ A simple tool for selecting random meals.
 
 ## Purpose
 To make everyday meal decisions easier.
+## Usage
+Add your meal choices and use the picker to decide what to eat.
