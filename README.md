@@ -12,3 +12,5 @@ A simple tool for selecting random meals.
 To make everyday meal decisions easier.
 ## Usage
 Add your meal choices and use the picker to decide what to eat.
+## Project Goals
+Simplify everyday meal selection decisions.
