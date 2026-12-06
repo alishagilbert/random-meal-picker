@@ -14,3 +14,6 @@ To make everyday meal decisions easier.
 Add your meal choices and use the picker to decide what to eat.
 ## Project Goals
 Simplify everyday meal selection decisions.
+## Key Benefits
+- Faster meal decisions
+- Convenient meal selection
