@@ -17,3 +17,5 @@ Simplify everyday meal selection decisions.
 ## Key Benefits
 - Faster meal decisions
 - Convenient meal selection
+## Future Improvements
+- Add meal category filters.
