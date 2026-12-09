@@ -19,3 +19,5 @@ Simplify everyday meal selection decisions.
 - Convenient meal selection
 ## Future Improvements
 - Add meal category filters.
+## Usage Tips
+Include only suitable and available meal options.
