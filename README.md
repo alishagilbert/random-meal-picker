@@ -21,3 +21,5 @@ Simplify everyday meal selection decisions.
 - Add meal category filters.
 ## Usage Tips
 Include only suitable and available meal options.
+## Maintenance Notes
+Check random selection behavior with empty meal lists.
